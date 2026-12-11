@@ -1,0 +1,125 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Jeison",
+      "usuario": "jeison53",
+      "clave": "Jeison2024!",
+      "rol": "admin"
+    },
+    {
+      "id": 2,
+      "nombre": "Kelvin",
+      "usuario": "kelvin21",
+      "clave": "Kelvin2024!",
+      "rol": "cliente"
+    },
+    {
+      "id": 3,
+      "nombre": "Bebo",
+      "usuario": "Bebo42",
+      "clave": "Bebo2025!",
+      "rol": "cliente"
+    }
+  ],
+  "turnos": [
+    {
+      "id": 1,
+      "clase": "Zumba",
+      "dia": "Lunes",
+      "hora": "06:00",
+      "cupoMax": 14,
+      "reservados": []
+    },
+    {
+      "id": 2,
+      "clase": "Zumba",
+      "dia": "Miercoles",
+      "hora": "18:00",
+      "cupoMax": 15,
+      "reservados": [
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "clase": "Spinning",
+      "dia": "Martes",
+      "hora": "07:00",
+      "cupoMax": 12,
+      "reservados": []
+    },
+    {
+      "id": 4,
+      "clase": "Spinning",
+      "dia": "Jueves",
+      "hora": "19:00",
+      "cupoMax": 12,
+      "reservados": []
+    },
+    {
+      "id": 5,
+      "clase": "Aerobicos",
+      "dia": "Lunes",
+      "hora": "08:00",
+      "cupoMax": 20,
+      "reservados": []
+    },
+    {
+      "id": 6,
+      "clase": "CrossFit",
+      "dia": "Martes",
+      "hora": "06:00",
+      "cupoMax": 10,
+      "reservados": []
+    },
+    {
+      "id": 7,
+      "clase": "CrossFit",
+      "dia": "Viernes",
+      "hora": "18:00",
+      "cupoMax": 10,
+      "reservados": []
+    },
+    {
+      "id": 8,
+      "clase": "Calistenia",
+      "dia": "Miercoles",
+      "hora": "07:00",
+      "cupoMax": 10,
+      "reservados": []
+    },
+    {
+      "id": 9,
+      "clase": "Pilates",
+      "dia": "Jueves",
+      "hora": "09:00",
+      "cupoMax": 15,
+      "reservados": []
+    },
+    {
+      "id": 10,
+      "clase": "Boxeo",
+      "dia": "Viernes",
+      "hora": "19:00",
+      "cupoMax": 12,
+      "reservados": []
+    },
+    {
+      "id": 11,
+      "clase": "Prenatal / postparto",
+      "dia": "Miercoles",
+      "hora": "10:00",
+      "cupoMax": 10,
+      "reservados": []
+    },
+    {
+      "id": 12,
+      "clase": "Yoga",
+      "dia": "Sabado",
+      "hora": "09:00",
+      "cupoMax": 15,
+      "reservados": []
+    }
+  ]
+}

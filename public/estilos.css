@@ -1,0 +1,161 @@
+﻿body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #1a1212;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px 0;
+}
+
+h1 {
+  color: #e63946;
+}
+
+h2 {
+  color: #d88;
+  font-size: 18px;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  background-color: #2c1f1f;
+  color: #eee;
+  border: 1px solid #5c2a2a;
+  border-radius: 4px;
+}
+
+input::placeholder {
+  color: #997;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 4px 4px 4px 0;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-principal {
+  background-color: #c1121f;
+}
+.btn-principal:hover {
+  background-color: #9e0d18;
+}
+
+.btn-salir {
+  background-color: #6a4c93;
+}
+.btn-salir:hover {
+  background-color: #563a7a;
+}
+
+.btn-cancelar {
+  background-color: transparent;
+  border: 1px solid #a4161a;
+  color: #e5989b;
+}
+.btn-cancelar:hover {
+  background-color: #3a1f20;
+}
+
+.btn-borrar {
+  background-color: #780000;
+}
+.btn-borrar:hover {
+  background-color: #5c0000;
+}
+
+.btn-editar {
+  background-color: #e85d75;
+}
+.btn-editar:hover {
+  background-color: #d1445d;
+}
+
+a {
+  color: #ff8fa3;
+}
+
+.error {
+  color: #ff6b6b;
+}
+
+.lleno {
+  color: #ff6b6b;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  text-align: left;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #4a2525;
+}
+
+th {
+  color: #e5989b;
+}
+
+.contenedorLogin {
+  display: flex;
+  width: 900px;
+  min-height: 450px;
+  background-color: #241818;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.ladoIzquierdo {
+  flex: 1;
+  background: linear-gradient(160deg, #6a040f, #370617);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+}
+
+.ladoIzquierdo h1 {
+  color: white;
+  font-size: 32px;
+}
+
+.frase {
+  color: #ffccd5;
+  font-size: 18px;
+}
+
+.ladoDerecho {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.panelDashboard {
+  width: 900px;
+  background-color: #241818;
+  border-radius: 8px;
+  padding: 30px 40px;
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+

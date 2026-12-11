@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Jeisons Gym</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="contenedorLogin">
+
+  <div class="ladoIzquierdo">
+    <h1>Jeisons Gym</h1>
+    <p class="frase">Comienza tu vida fitness hoy</p>
+  </div>
+
+  <div class="ladoDerecho">
+    <div id="panelLogin">
+      <h2>Iniciar sesion</h2>
+      <input type="text" id="loginUsuario" placeholder="usuario">
+      <input type="password" id="loginClave" placeholder="clave">
+      <button class="btn-principal" onclick="hacerLogin()">Entrar</button>
+      <p class="error" id="errorLogin"></p>
+      <p>No tenes cuenta? <a href="#" onclick="mostrarRegistro()">Registrate</a></p>
+    </div>
+
+    <div id="panelRegistro" style="display:none">
+      <h2>Registrarse</h2>
+      <input type="text" id="regNombre" placeholder="nombre completo">
+      <input type="text" id="regUsuario" placeholder="usuario">
+      <input type="password" id="regClave" placeholder="clave">
+      <button class="btn-principal" onclick="hacerRegistro()">Crear cuenta</button>
+      <p class="error" id="errorRegistro"></p>
+      <p>Ya tenes cuenta? <a href="#" onclick="mostrarLogin()">Entra aca</a></p>
+    </div>
+  </div>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

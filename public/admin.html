@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Jeisons Gym - Admin</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="panelDashboard">
+  <div class="encabezado">
+    <h1>Jeisons Gym - Admin</h1>
+    <div>
+      <p>Hola <span id="nombreUsuario"></span></p>
+      <button class="btn-salir" onclick="salir()">Cerrar sesion</button>
+    </div>
+  </div>
+
+  <div class="seccionFormulario">
+    <h2>Crear turno</h2>
+    <select id="nuevaClase">
+      <option>Zumba</option>
+      <option>Spinning</option>
+      <option>Aerobicos</option>
+      <option>CrossFit</option>
+      <option>Calistenia</option>
+      <option>Pilates</option>
+      <option>Boxeo</option>
+      <option>Prenatal / postparto</option>
+      <option>Yoga</option>
+    </select>
+    <input type="text" id="nuevoDia" placeholder="dia (ej Lunes)">
+    <input type="text" id="nuevaHora" placeholder="hora de inicio">
+    <input type="number" id="nuevoCupo" placeholder="cantidad de personas">
+    <button class="btn-principal" id="botonGuardar" onclick="crearTurno()">Agregar turno</button>
+    <button class="btn-cancelar" onclick="cancelarEdicion()">Cancelar edicion</button>
+  </div>
+
+  <h2>Turnos actuales</h2>
+  <table id="tablaTurnos">
+    <tr>
+      <th>Clase</th>
+      <th>Dia</th>
+      <th>Hora</th>
+      <th>Cupo</th>
+      <th>Anotados</th>
+      <th>Accion</th>
+    </tr>
+  </table>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
